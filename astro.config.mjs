@@ -1,6 +1,6 @@
 import { defineConfig } from 'astro/config';
 import mdx from '@astrojs/mdx';
-import UnoCSS from 'unocss/astro';
+import UnoCSS from '@unocss/astro';
 
 import sitemap from '@astrojs/sitemap';
 
