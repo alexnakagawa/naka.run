@@ -1,11 +1,11 @@
 import { defineCollection, z } from "astro:content";
+import { glob } from "astro/loaders";
 
 const writing = defineCollection({
-  // Type-check frontmatter using a schema
+  loader: glob({ pattern: "**/*.md", base: "./src/content/writing" }),
   schema: z.object({
     title: z.string(),
     description: z.string(),
-    // Transform string to Date object
     pubDate: z
       .string()
       .or(z.date())
@@ -19,7 +19,7 @@ const writing = defineCollection({
 });
 
 const favorites = defineCollection({
-  // Type-check frontmatter using a schema
+  loader: glob({ pattern: "**/*.md", base: "./src/content/favorites" }),
   schema: z.object({
     title: z.string(),
     description: z.string(),
