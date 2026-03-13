@@ -58,7 +58,7 @@ const favorites = (await getCollection("favorites")).sort(
                                         },
                                     )}
                                 </time>
-                                <a href={`/favorites/${post.slug}/`}>
+                                <a href={`/favorites/${post.id}/`}>
                                     {post.data.title}
                                 </a>
                             </li>
