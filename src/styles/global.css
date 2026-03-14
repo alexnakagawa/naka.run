@@ -143,3 +143,22 @@ blockquote {
     margin: 0px;
     font-style: italic;
 }
+
+/* Override UnoCSS prose/typography preset colors for dark Flexoki theme */
+.prose {
+    color: var(--flexoki-200);
+}
+.prose h1,
+.prose h2,
+.prose h3,
+.prose h4,
+.prose h5,
+.prose h6,
+.prose p,
+.prose li,
+.prose ul,
+.prose ol,
+article,
+a {
+    color: var(--flexoki-200) !important;
+}
