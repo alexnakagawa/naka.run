@@ -11,15 +11,15 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/mdx": "^5.0.0",
-    "@astrojs/rss": "^4.0.17",
-    "@astrojs/sitemap": "^3.7.1",
-    "@unocss/astro": "^66.6.6",
-    "astro": "^6.0.4"
+    "@astrojs/mdx": "^8.2.1",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.8",
+    "@unocss/astro": "^66.15.0",
+    "astro": "^7.5.8"
   },
   "devDependencies": {
-    "@unocss/preset-uno": "^66.6.6",
-    "@unocss/reset": "^66.6.6",
-    "unocss": "^66.6.6"
+    "@unocss/preset-uno": "^66.15.0",
+    "@unocss/reset": "^66.15.0",
+    "unocss": "^66.15.0"
   }
 }
