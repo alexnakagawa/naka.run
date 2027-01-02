@@ -4,9 +4,12 @@ import BaseHead from '../components/BaseHead.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 
-type Props = CollectionEntry<'writing'>['data'];
+type PostData = CollectionEntry<'writing'>['data'];
+type Props = PostData | { frontmatter: PostData };
 
-const { title, description, pubDate, updatedDate, heroImage } = Astro.props;
+// Markdown/MDX pages pass their data as `frontmatter`; collection pages pass it directly.
+const { title, description, pubDate, updatedDate, heroImage } =
+	'frontmatter' in Astro.props ? Astro.props.frontmatter : Astro.props;
 ---
 
 <html lang="en">
